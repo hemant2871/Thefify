@@ -448,10 +448,10 @@ https://www.linkedin.com/in/hemant-sharma-3135b4290
 🔹 Technical Documentation & System Design  
 
 📧 Email:  
-himanshi.jain.ai@gmail.com
+tiwarihimanshu0211@gmail.com
 
 💼 LinkedIn:  
-https://www.linkedin.com/in/himanshi-jain-ai
+www.linkedin.com/in/himanshu-kumar-tiwari
 
 ---
 
@@ -462,10 +462,10 @@ https://www.linkedin.com/in/himanshi-jain-ai
 🔹 IoT Automation & Smart Devices  
 
 📧 Email:  
-himanshu.tiwari.dev@gmail.com
+himanshi.20.jain@gmail.com
 
 💼 LinkedIn:  
-https://www.linkedin.com/in/himanshu-tiwari-dev
+https://www.linkedin.com/in/himanshi-jain-341176337/
 
 ---
 
