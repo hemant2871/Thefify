@@ -1,0 +1,40 @@
+import serial
+import cv2
+import requests
+from telegram_alert import send_message, send_photo
+
+arduino = serial.Serial('COM3', 115200)
+
+url = "http://100.113.87.164:8080/video"
+
+while True:
+
+    data = arduino.readline().decode().strip()
+
+    print(data)
+
+    if data == "INTRUDER":
+
+        cap = cv2.VideoCapture(url)
+
+        ret, frame = cap.read()
+
+        if ret:
+
+            cv2.imwrite("capture.jpg", frame)
+
+            print("Image Captured")
+
+            prediction = "human"
+
+            if prediction == "human":
+
+                send_message(
+                    "🚨 SECURITY ALERT\n\nHuman Detected in Restricted Area"
+                )
+
+                send_photo("capture.jpg")
+
+                print("Telegram Alert Sent")
+
+        cap.release()

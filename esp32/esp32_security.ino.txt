@@ -1,0 +1,60 @@
+#include <WiFi.h>
+<h3>LDR VALUE : LDRVALUE</h3>
+<h3>ESP32 IP : 192.168.4.1</h3>
+</div>
+</body>
+</html>
+
+)rawliteral";
+
+  page.replace("STATUSTEXT", statusText);
+  page.replace("STATUSCOLOR", statusColor);
+  page.replace("LDRVALUE", String(ldrValue));
+
+  server.send(200, "text/html", page);
+}
+
+void setup() {
+
+  Serial.begin(115200);
+
+  pinMode(LDR_PIN, INPUT);
+  pinMode(BUZZER_PIN, OUTPUT);
+  pinMode(LED_PIN, OUTPUT);
+
+  digitalWrite(BUZZER_PIN, LOW);
+  digitalWrite(LED_PIN, LOW);
+
+  WiFi.softAP(ssid, password);
+
+  Serial.println("ESP32 HOTSPOT STARTED");
+  Serial.println(WiFi.softAPIP());
+
+  server.on("/", handleRoot);
+
+  server.begin();
+}
+
+void loop() {
+
+  server.handleClient();
+
+  int ldrValue = analogRead(LDR_PIN);
+
+  Serial.println(ldrValue);
+
+  if(ldrValue < threshold) {
+
+    digitalWrite(BUZZER_PIN, HIGH);
+    digitalWrite(LED_PIN, HIGH);
+
+    Serial.println("INTRUDER");
+  }
+  else {
+
+    digitalWrite(BUZZER_PIN, LOW);
+    digitalWrite(LED_PIN, LOW);
+  }
+
+  delay(200);
+}

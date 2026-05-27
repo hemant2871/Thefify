@@ -1,0 +1,34 @@
+import requests
+
+TOKEN = "YOUR_BOT_TOKEN"
+CHAT_ID = "YOUR_CHAT_ID"
+
+
+def send_message(message):
+
+    url = f"https://api.telegram.org/bot{TOKEN}/sendMessage"
+
+    data = {
+        "chat_id": CHAT_ID,
+        "text": message
+    }
+
+    requests.post(url, data=data)
+
+
+def send_photo(photo_path):
+
+    url = f"https://api.telegram.org/bot{TOKEN}/sendPhoto"
+
+    photo = open(photo_path, "rb")
+
+    data = {
+        "chat_id": CHAT_ID,
+        "caption": "🚨 Human Detected"
+    }
+
+    files = {
+        "photo": photo
+    }
+
+    requests.post(url, data=data, files=files)
