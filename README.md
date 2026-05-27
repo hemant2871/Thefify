@@ -307,9 +307,7 @@ AI-Smart-Surveillance-System/
 │
 ├── images/
 │
-├── README.md
-│
-└── LICENSE
+└── README.md
 ```
 
 ---
@@ -411,8 +409,73 @@ Interrupt laser beam.
 
 ---
 
+
 ## Step 6
 
 Receive Telegram alert.
+
+---
+# 👨‍💻 Authors
+
+| Name | Role |
+|---|---|
+| Hemant Sharma | AI, IoT & Computer Vision Developer |
+| Himanshi Jain | AI Research, CNN Training & System Documentation |
+| Himanshu Tiwari | Hardware Integration, IoT Systems & Embedded Development |
+
+---
+
+# 🤝 Connect With Us
+
+## Hemant Sharma
+
+🔹 AI + IoT Developer  
+🔹 Computer Vision Enthusiast  
+🔹 Smart Surveillance Systems  
+
+📧 Email:  
+hemant.sharma2871@gmail.com
+
+💼 LinkedIn:  
+https://www.linkedin.com/in/hemant-sharma-3135b4290
+
+---
+
+## Himanshu Tiwari
+
+🔹 Deep Learning & AI Research  
+🔹 CNN Model Optimization  
+🔹 Technical Documentation & System Design  
+
+📧 Email:  
+himanshi.jain.ai@gmail.com
+
+💼 LinkedIn:  
+https://www.linkedin.com/in/himanshi-jain-ai
+
+---
+
+## Himanshi Jain
+
+🔹 Embedded Systems Developer  
+🔹 ESP32 & Hardware Integration  
+🔹 IoT Automation & Smart Devices  
+
+📧 Email:  
+himanshu.tiwari.dev@gmail.com
+
+💼 LinkedIn:  
+https://www.linkedin.com/in/himanshu-tiwari-dev
+
+---
+
+# ⭐ Support The Project
+
+If you found this project useful:
+
+- ⭐ Star this repository
+- 🍴 Fork the repository
+- 📢 Share the project
+- 🤝 Contribute to development
 
 ---
