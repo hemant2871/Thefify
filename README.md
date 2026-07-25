@@ -443,9 +443,9 @@ https://www.linkedin.com/in/hemant-sharma-3135b4290
 
 ## Himanshu Tiwari
 
-🔹 Deep Learning & AI Research  
-🔹 CNN Model Optimization  
-🔹 Technical Documentation & System Design  
+🔹 Embedded Systems Developer  
+🔹 ESP32 & Hardware Integration  
+🔹 IoT Automation & Smart Devices 
 
 📧 Email:  
 tiwarihimanshu0211@gmail.com
@@ -457,9 +457,9 @@ www.linkedin.com/in/himanshu-kumar-tiwari
 
 ## Himanshi Jain
 
-🔹 Embedded Systems Developer  
-🔹 ESP32 & Hardware Integration  
-🔹 IoT Automation & Smart Devices  
+🔹 Deep Learning & AI Research  
+🔹 CNN Model Optimization  
+🔹 Technical Documentation & System Design  
 
 📧 Email:  
 himanshi.20.jain@gmail.com
